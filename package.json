@@ -1,0 +1,18 @@
+{
+  "name": "auth_drizzle",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": " node dist/server.js",
+    "build": "tsc -p .",
+    "dev": "tsc-watch --onSuccess \"node dist/server.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "tsc-watch": "^7.2.0"
+  }
+}
